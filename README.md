@@ -70,7 +70,7 @@ This system is ideal for enterprise teams, agencies, and large-scale projects.
 ### 🛠️ Admin Dashboard
 
 <p align="center">
-  <img src="screenshots/admin-dashboard.png" width="800"/>
+  <img src="screenshots/admin-dashboard.jpeg" width="800"/>
 </p>
 
 ---
@@ -78,7 +78,7 @@ This system is ideal for enterprise teams, agencies, and large-scale projects.
 ### 🧑‍💻 Create Project
 
 <p align="center">
-  <img src="screenshots/create-project.png" width="800"/>
+  <img src="screenshots/create-project.jpeg" width="800"/>
 </p>
 
 ---
@@ -86,7 +86,7 @@ This system is ideal for enterprise teams, agencies, and large-scale projects.
 ### 📊 Project Dashboard
 
 <p align="center">
-  <img src="screenshots/project-dashboard.png" width="800"/>
+  <img src="screenshots/project-dashboard.jpeg" width="800"/>
 </p>
 
 ---
@@ -94,7 +94,7 @@ This system is ideal for enterprise teams, agencies, and large-scale projects.
 ### 💬 Live Team Chat
 
 <p align="center">
-  <img src="screenshots/live-chat.png" width="800"/>
+  <img src="screenshots/live-chat.jpeg" width="800"/>
 </p>
 
 ---
